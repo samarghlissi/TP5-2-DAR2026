@@ -41,8 +41,8 @@ Erreur : aucun compte avec le code 99.
 
 
  – Exécution RMI classique (serveur + client)**
-![Serveur ](images/capture1_serveur_.png)
-![Client ](images/capture2_client_.png)
+![Serveur ](images/capture1_serveur.png)
+![Client ](images/capture2_client.png)
 
 
 ## Synthèse
